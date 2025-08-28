@@ -1,0 +1,21 @@
+.utensils {
+    color: rgb(32, 93, 95);
+    background-color: rgb(153, 198, 200);
+    width: 100px;
+}
+.clothes {
+    color: red;
+    background-color: maroon;
+    width: 100px;
+}
+.food {
+    color: rgb(167, 131, 83);
+    background-color: blanchedalmond;
+    width: 100px;
+}
+*{
+    font-family: cursive;
+    font-style: italic;
+    border-radius: 15px;
+    width: 400px;
+}
